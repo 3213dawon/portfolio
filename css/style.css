@@ -98,7 +98,7 @@ header .navbar {
 .beads-section {
     padding: 80px 0;
     text-align: center;
-    background-image: url(../images/구슬\ 꿰메는\ 실\ \(최종\).png);
+    background-image: url(../images/thread-pc.png);
     background-repeat: no-repeat;
     background-position: center;
 }
@@ -530,7 +530,7 @@ footer {
         gap: 30px;
     }
     .beads-section {
-        background-image: url(../images/구슬\ 꿰메는\ 실\ \(최종\ -\ 반응형\).png);
+        background-image: url(../images/thread-mobile.png);
         background-repeat: no-repeat;
         background-position: center;
         background-size: auto 60%;
